@@ -1,23 +1,24 @@
-﻿# 🕌 إسلامي AI - مركز التوزيع والتحميل المباشر الرسمي (Official Public Releases)
+# 🕌 إسلامي AI — Islami AI
 
-مرحباً بك في مستودع الإصدارات العامة والتوزيع الرسمي لتطبيق **إسلامي AI (Islami App)**.
+الإصدارات الرسمية لتطبيق **إسلامي AI** لهواتف أندرويد.
+Official Android releases of **Islami AI**.
 
----
+## 📥 التحميل — Download
 
-### 📥 روابط التحميل المباشر (Direct Downloads):
+**[⬇️ islami-ai.apk](https://github.com/cayrx/islami-ai-releases/releases/latest/download/islami-ai.apk)**
 
-| الإصدار | نوع الحزمة | رابط التحميل المباشر |
-| :--- | :--- | :--- |
-| **v3.6.3 (الأحدث)** | **Android APK** | [تحميل مباشر islami-ai-v3.6.3.apk](https://github.com/cayrx/islami-ai-releases/releases/latest/download/islami-ai-v3.6.3.apk) |
+هذا الرابط يعطيك أحدث نسخة دائماً. يعمل على أندرويد 7 أو أحدث.
+This link always gives you the newest version. Requires Android 7 or later.
 
----
+الموقع — Website: https://islami.cayrx.com
 
-### 🌟 أبرز مميزات التحديث الأخير v3.6.3:
-- 📖 **المصحف الشريف**: مشغل صوتي عائم دائم ومدمج، تنقية الخطوط وإلغاء الدوائر المفرغة، وتفسير مجمع الملك فهد عالي الوضوح.
-- 🤝 **قسم المجتمع وسباق الخيرات**: نظام رتب إسلامية تدريجي، مهام يومية تفاعلية، حائط أدعية المسلمين التفاعلي مع زر آمين، وختمة جماعية.
-- 🌍 **دعم متعدد اللغات**: 7 لغات عالمية (العربية، الإنجليزية، النرويجية، الفرنسية، الإندونيسية، التركية، الأردية) لواجهات التطبيق والردود الذكية.
-- 🕌 **مواقيت الصلاة والأذان**: صوت نقي بلا تكرار وإمكانية الإيقاف المباشر.
-- 🧭 **بوصلة القبلة الذكية**: تصميم مذهب وثلاثي الأبعاد.
+## التثبيت — Install
 
----
-صُنع بـ ❤️ لخدمة المسلمين في شتى بقاع الأرض.
+- حمّل الملف وافتحه. إن طلب هاتفك السماح للمتصفح بتثبيت التطبيقات فوافق.
+- لديك نسخة سابقة من الموقع؟ ثبّت الجديدة فوقها دون حذف القديمة، فتبقى بياناتك.
+
+- Download the file and open it. If your phone asks to let the browser install apps, allow it.
+- Already have a version from the website? Install the new one over it, without uninstalling, to keep your data.
+
+الجديد في كل نسخة وبصمة الملف (SHA-256) في [صفحة الإصدارات](https://github.com/cayrx/islami-ai-releases/releases).
+What's new and the file's SHA-256 are on the [releases page](https://github.com/cayrx/islami-ai-releases/releases).
